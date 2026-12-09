@@ -10,5 +10,5 @@ public sealed class Repository3
 
     public Model3? Find(int id) => _items.FirstOrDefault(x => x.Id == id);
 
-    public decimal Cost(int qty) => PriceCalculator.Total(3.5m, qty) + 6m;
+    public decimal Cost(int qty) => PriceCalculator.Total(3.5m, qty) + 7m;
 }
