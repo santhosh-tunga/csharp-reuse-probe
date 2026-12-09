@@ -1,0 +1,3 @@
+# csharp-reuse-probe
+
+Throwaway test repository for Samixa Context Engine incremental-analysis tests. Synthetic code only.
